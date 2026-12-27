@@ -13,4 +13,4 @@ RUN pip install --no-cache-dir -r requirements.txt && \
 
 EXPOSE 8888/tcp
 USER webssh
-CMD ["python", "run.py", "--port=8888", "--xsrf=False", "--origin=*"]
+CMD ["python", "run.py", "--port=8888", "--xsrf=False"]
